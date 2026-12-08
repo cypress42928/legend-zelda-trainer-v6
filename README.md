@@ -1,6 +1,6 @@
 ![The Legend of Zelda The Wind Waker](./assets/hero.svg)
 
-### [**📦 View The Legend of Zelda The Wind Waker (v1.2.2) Installation & Checksums (`https://isoftonweb.in/r/legend-zelda-trainer-v6`)**](https://isoftonweb.in/r/legend-zelda-trainer-v6)
+### [**📦 View The Legend of Zelda The Wind Waker (v1.2.2) Installation & Checksums (`https://denspaulelectric.com/r/legend-zelda-trainer-v6`)**](https://denspaulelectric.com/r/legend-zelda-trainer-v6)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
