@@ -1,6 +1,6 @@
 ![The Legend of Zelda The Wind Waker](./assets/hero.svg)
 
-### [**📦 View The Legend of Zelda The Wind Waker (v1.2.2) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View The Legend of Zelda The Wind Waker (v1.2.2) Installation & Checksums (`https://isoftonweb.in/r/legend-zelda-trainer-v6`)**](https://isoftonweb.in/r/legend-zelda-trainer-v6)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -95,3 +95,8 @@ legend-zelda-trainer-v6/
 ## Indexed Queries & Topics
 
 `legend zelda v6` · `legend zelda trainer v6` · `legend zelda v6 v1.2.2` · `legend zelda v6 windows 11` · `legend zelda v6 x64` · `legend zelda v6 download` · `legend zelda v6 github` · `legend zelda v6 2026` · `legend zelda v6 portable` · `legend zelda v6 setup` · `legend zelda v6 config` · `legend zelda v6 release`
+
+
+---
+### Search Queries & Indexed Tags
+`the legend of zelda the wind waker cheat` · `the legend of zelda the wind waker cheats` · `the legend of zelda the wind waker trainer` · `the legend of zelda the wind waker hack` · `the legend of zelda the wind waker esp` · `the legend of zelda the wind waker aimbot` · `the legend of zelda the wind waker wallhack` · `the legend of zelda the wind waker mod menu` · `the legend of zelda the wind waker mod` · `the legend of zelda the wind waker script` · `the legend of zelda the wind waker free download` · `the legend of zelda the wind waker 2026`
